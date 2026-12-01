@@ -6,10 +6,8 @@ html {
 *:after {
   box-sizing: inherit;
 }
- body {background-color: rgb(198, 82, 165);}
 
- 
-/* Skip link utility: hidden until focused */
+/* Accessibility skip link */
 .visually-hidden {
   border: 0;
   clip: rect(0, 0, 0, 0);
@@ -20,4 +18,249 @@ html {
   position: absolute;
   white-space: nowrap;
   width: 1px;
+}
+
+/* 2. Consistent Typography & Color Usage */
+:root {
+  --bg-page: #fdf2f8;
+  --bg-card: #ffffff;
+  --primary: #9d174d;
+  --primary-dark: #701a3c;
+  --accent: #c652a5;
+  --text-main: #1f2937;
+  --text-muted: #4b5563;
+  --border-light: #f9a8d4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover,
+a:focus {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* 3. Primary Header & Flexbox Navigation */
+header.primary {
+  background-color: var(--primary);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem 1rem;
+  margin-bottom: 2rem;
+}
+
+header.primary h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 2.25rem;
+}
+
+header.primary h1 a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+header.primary .subtitle {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.05rem;
+  opacity: 0.9;
+}
+
+nav.primary ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav.primary a {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: var(--accent);
+  color: #ffffff;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+nav.primary a:hover,
+nav.primary a:focus {
+  background-color: var(--primary-dark);
+  text-decoration: none;
+}
+
+/* 4. Main Content & Sections (Box Model) */
+main#main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-bottom: 2.5rem;
+}
+
+section#content,
+section#flexbox-froggy {
+  background-color: var(--bg-card);
+  padding: 1.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--primary);
+  border-bottom: 2px solid var(--border-light);
+  padding-bottom: 0.5rem;
+}
+
+/* 5. Recent Posts Grid with Flexbox */
+section#blog {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+section#blog > h2 {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+article.post {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  padding: 1.25rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+article.post .post-date {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+article.post figure {
+  margin: 0 0 1rem 0;
+}
+
+article.post figcaption {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+  font-style: italic;
+}
+
+article.post h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+article.post p {
+  margin: 0 0 1rem 0;
+  flex-grow: 1;
+}
+
+footer.post-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid #fce7f3;
+  padding-top: 0.75rem;
+}
+
+/* 6. Sidebar Widgets with Flexbox */
+aside {
+  background-color: #fce7f3;
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border-light);
+}
+
+aside .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+article.widget {
+  flex: 1 1 300px;
+  background-color: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+}
+
+article.widget h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+article.widget footer {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #fce7f3;
+}
+
+/* 7. Primary Footer */
+footer.primary {
+  background-color: var(--primary-dark);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+footer.primary p {
+  margin: 0;
+}
+
+/* 8. Responsive Design Using Media Queries */
+@media (max-width: 768px) {
+  header.primary h1 {
+    font-size: 1.75rem;
+  }
+
+  nav.primary ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav.primary a {
+    width: 200px;
+    text-align: center;
+  }
+
+  section#blog,
+  aside .container {
+    flex-direction: column;
+  }
 }

@@ -1,0 +1,139 @@
+/* Box Model Reset */
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+/* Page Typography & Colors */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #fdf2f8;
+  color: #222222;
+}
+
+/* Top Header & Flexbox Navigation */
+body > header {
+  background-color: #8a2c70;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 15px;
+  margin-bottom: 25px;
+}
+
+body > header h1 {
+  margin: 0 0 15px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #c652a5;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #6b1d56;
+}
+
+/* Main Article Card */
+main {
+  max-width: 850px;
+  margin: 0 auto 40px auto;
+  padding: 0 15px;
+}
+
+article {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  border: 2px solid #e5b8d7;
+}
+
+article header h2 {
+  color: #8a2c70;
+  border-bottom: 2px solid #c652a5;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: #8a2c70;
+  margin-bottom: 8px;
+}
+
+/* Definition Lists, Code & Blockquotes */
+dt {
+  font-weight: bold;
+  color: #8a2c70;
+  margin-top: 10px;
+}
+
+dd {
+  margin-left: 20px;
+  margin-bottom: 8px;
+}
+
+code {
+  background-color: #fce7f3;
+  color: #8a2c70;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+blockquote {
+  background-color: #fdf2f8;
+  border-left: 4px solid #c652a5;
+  margin: 15px 0;
+  padding: 12px 20px;
+  font-style: italic;
+}
+
+/* Links & Footer */
+a {
+  color: #8a2c70;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #8a2c70;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 15px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsive Media Query */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  article {
+    padding: 18px;
+  }
+}

@@ -1,125 +1,107 @@
-/* 1. Box Model & Reset */
+/* Box Model Reset */
 html {
   box-sizing: border-box;
 }
-*,
-*:before,
-*:after {
+*, *:before, *:after {
   box-sizing: inherit;
 }
 
-/* 2. Consistent Typography & Color Usage */
-:root {
-  --primary-bg: rgb(198, 82, 165);
-  --card-bg: #ffffff;
-  --accent-color: #9d174d;
-  --accent-hover: #701a3c;
-  --text-main: #1f2937;
-  --text-muted: #4b5563;
-}
-
+/* Page Typography & Colors */
 body {
   margin: 0;
-  padding: 0;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
-  background-color: var(--primary-bg);
-  color: var(--text-main);
+  background-color: #c652a5;
+  color: #222222;
 }
 
-/* 3. Box Model, Margins, Padding & Selectors */
+/* Header */
 header {
-  background-color: var(--accent-color);
+  background-color: #8a2c70;
   color: #ffffff;
   text-align: center;
-  padding: 2.5rem 1rem;
-  margin-bottom: 2rem;
+  padding: 30px 15px;
+  margin-bottom: 25px;
 }
 
 header h1 {
-  margin: 0 0 0.5rem 0;
-  font-size: 2rem;
+  margin: 0 0 8px 0;
 }
 
 header p {
   margin: 0;
-  opacity: 0.9;
 }
 
+/* Main Container */
 main {
-  max-width: 800px;
-  margin: 0 auto 3rem auto;
-  padding: 0 1.25rem;
+  max-width: 750px;
+  margin: 0 auto 40px auto;
+  padding: 0 15px;
 }
 
 section {
-  background-color: var(--card-bg);
-  padding: 2rem;
+  background-color: #ffffff;
+  padding: 25px;
   border-radius: 8px;
-  border: 1px solid #f9a8d4;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border: 2px solid #8a2c70;
 }
 
-/* 4. Flexbox for Layout & Alignment */
-section > ul {
+h2 {
+  margin-top: 0;
+  color: #8a2c70;
+}
+
+/* Flexbox Assignment List */
+section ul {
   list-style: none;
   padding: 0;
-  margin: 1.5rem 0 0 0;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 12px;
 }
 
-section > ul > li {
-  padding: 0.85rem 1rem;
+section li {
   background-color: #fdf2f8;
-  border-left: 4px solid var(--accent-color);
+  padding: 12px 15px;
+  border-left: 4px solid #c652a5;
   border-radius: 4px;
 }
 
-/* Nested list for Positioning Exercises */
+/* Nested Positioning Links */
 li ul {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0.5rem 0 0 0;
-  margin: 0;
+  gap: 8px;
+  margin-top: 8px;
 }
 
-li ul li a {
-  display: inline-block;
-  padding: 0.25rem 0.65rem;
+li ul li {
   background-color: #fce7f3;
-  border-radius: 4px;
-  font-size: 0.9rem;
+  border-left: none;
+  padding: 5px 10px;
 }
 
-/* Link Selectors & Hover States */
+/* Links */
 a {
-  color: var(--accent-color);
+  color: #8a2c70;
+  font-weight: bold;
   text-decoration: none;
-  font-weight: 600;
 }
 
-a:hover,
-a:focus {
-  color: var(--accent-hover);
+a:hover {
   text-decoration: underline;
 }
 
-/* 5. Responsive Design Using Media Queries */
+/* Responsive Media Query */
 @media (max-width: 600px) {
-  header {
-    padding: 1.75rem 1rem;
-  }
-
   header h1 {
     font-size: 1.5rem;
   }
 
   section {
-    padding: 1.25rem;
+    padding: 15px;
   }
 
   li ul {

@@ -1,0 +1,161 @@
+:root {
+  /* Regular Mode: Matches your IFSC 11003 Course Homepage palette */
+  --bg-color: #c25998;
+  --header-bg: #7a2059;
+  --header-text: #ffffff;
+  --surface-color: #ffffff;
+  --subcard-bg: #fcf2f7;
+  --text-color: #2b1824;
+  --heading-color: #7a2059;
+  --accent-color: #a62675;
+  --border-color: #f0d4e5;
+}
+
+body.infrared-mode {
+  /* Infrared Mode: High-contrast dark thermal sensor palette */
+  --bg-color: #0d0408;
+  --header-bg: #1f0612;
+  --header-text: #ffe6f0;
+  --surface-color: #1a0810;
+  --subcard-bg: #290c19;
+  --text-color: #ffe6f0;
+  --heading-color: #ff5ca1;
+  --accent-color: #ff2a85;
+  --border-color: #5c1636;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Full-width dark plum banner header like your homepage */
+header {
+  width: 100%;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  text-align: center;
+  padding: 2.25rem 1.25rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0 0 1rem;
+  font-size: 2.1rem;
+  letter-spacing: 0.3px;
+}
+
+nav {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+nav a {
+  color: var(--header-text);
+  background-color: rgba(255, 255, 255, 0.12);
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+button#ir-toggle {
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: var(--surface-color);
+  color: var(--heading-color);
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+}
+
+main, footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+/* Elevated white rounded cards matching your Course Assignments container */
+section {
+  background-color: var(--surface-color);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+section h2 {
+  margin-top: 0;
+  color: var(--heading-color);
+  font-size: 1.6rem;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Soft tinted sub-blocks with the left accent bar like your assignment rows */
+section h3 {
+  background-color: var(--subcard-bg);
+  border-left: 4px solid var(--accent-color);
+  color: var(--heading-color);
+  padding: 0.6rem 0.9rem;
+  margin: 1.25rem 0 0.5rem;
+  border-radius: 0 6px 6px 0;
+  font-size: 1.15rem;
+}
+
+section p {
+  margin: 0.5rem 0 1rem;
+  padding-left: 0.25rem;
+}
+
+/* Uniform image sizing for both rovers */
+img {
+  width: 100%;
+  max-width: 450px;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  margin: 1.25rem auto;
+  border: 2px solid var(--border-color);
+}
+
+body.infrared-mode img {
+  filter: hue-rotate(300deg) contrast(1.15);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+footer {
+  background-color: var(--surface-color);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+footer a {
+  color: var(--accent-color);
+  font-weight: 600;
+}

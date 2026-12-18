@@ -3,17 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NASA Mars Rovers project for IFSC 11003.">
+  <meta name="description" content="Educational digital exhibit exploring NASA's Mars Rover Program, featuring Curiosity and Perseverance.">
   <meta name="author" content="Terrence West">
   <title>NASA Mars Rovers | IFSC 11003</title>
-  <link href="CSS/style.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="javascript/pink.js" defer></script>
 </head>
 <body>
   <header>
     <h1>NASA Mars Rovers</h1>
+    <nav aria-label="Main Navigation">
+      <a href="#overview">Overview</a>
+      <a href="#curiosity">Curiosity</a>
+      <a href="#perseverance">Perseverance</a>
+      <button id="ir-toggle" type="button" aria-pressed="false">
+        Enable Infrared Mode
+      </button>
+    </nav>
   </header>
-  <main>
-    <p>Project content coming soon.</p>
+
+      <section id="overview">
+      <h2>Mission Overview</h2>
+      <p>NASA’s Mars Exploration Program is a long-term robotic effort to explore the Red Planet using a coordinated fleet of orbiters, landers, and rovers. Instead of sending just one mission at a time, NASA uses a step-by-step strategy that started with "Follow the Water" and has now evolved into "Seek Signs of Life" and "Prepare for Human Exploration." By studying Martian geology, climate history, and surface conditions, these missions work together to figure out whether Mars was ever habitable—and to gather the crucial data needed to safely send astronauts there in the future.</p>
+    </section>
+
+    </section>
+
+    <section id="curiosity">
+      <h2>Curiosity Rover</h2>
+      <img src="img/curiosity.jpg" alt="NASA’s Curiosity rover sitting on the dusty, rocky surface of Mars inside Gale Crater, showing its six aluminum wheels, tall camera mast, and 7-foot robotic arm extended toward Mount Sharp.">
+      
+      <h3>Mission Overview</h3>
+      <p>As the centerpiece of NASA’s Mars Science Laboratory mission, Curiosity is basically a mobile chemistry lab sent to Mars to answer one big question: Did the planet ever have the right environmental conditions to support microscopic life? Along with searching for signs of ancient habitability, the rover studies Martian rocks and climate history while measuring surface radiation to help NASA plan for future human missions. Even though its original mission was only supposed to last two years, Curiosity is still going strong over 14 years later as it climbs the foothills of Mount Sharp.</p>
+      
+      <h3>Launch and Landing</h3>
+      <p>Curiosity launched from Cape Canaveral, Florida, on November 26, 2011, aboard an Atlas V rocket. After an eight-month trip through space, it landed inside Gale Crater on August 6, 2012. Because Curiosity was way too heavy to bounce onto the surface in giant airbags like earlier rovers, engineers had to invent a brand-new "sky crane" landing system. During a tense sequence NASA called the "Seven Minutes of Terror," a rocket-powered platform hovered above the ground and lowered the rover gently onto its wheels using nylon cables before flying away to crash at a safe distance.</p>
+      
+      <h3>Major Discoveries</h3>
+      <ul>
+        <li><strong>Ancient Lakes and Streams:</strong> Shortly after landing, Curiosity found smooth, rounded pebbles that could only have been shaped by flowing water. It also analyzed mudstone in an area called Yellowknife Bay, proving that a freshwater lake once existed there with all the basic chemical ingredients needed for microbial life.</li>
+        <li><strong>Complex Organic Molecules:</strong> Curiosity’s onboard labs discovered preserved organic carbon compounds inside 3.5-billion-year-old rocks, including long-chain organic molecules in a drill sample nicknamed "Cumberland"—the largest organic molecules found on Mars so far.</li>
+        <li><strong>Methane and Atmosphere Loss:</strong> By measuring gases in the air, Curiosity confirmed that Mars lost most of its thicker ancient atmosphere and surface water to space. It also picked up mysterious seasonal spikes of methane gas.</li>
+        <li><strong>Radiation Levels for Astronauts:</strong> The rover measured surface radiation throughout its trip and on the ground, showing that astronauts on Mars would face radiation levels similar to those on the International Space Station.</li>
+      </ul>
+
+      <h3>Technical and Design Features</h3>
+      <ul>
+        <li><strong>Size and Mobility:</strong> About the size of a small SUV, Curiosity is 10 feet long, 9 feet wide, and 7 feet tall, weighing nearly 2,000 pounds on Earth. It uses a specialized six-wheel suspension system that lets it roll right over rocks up to two feet high without tipping over.</li>
+        <li><strong>Power Source:</strong> Instead of relying on solar panels that can get covered in Martian dust, Curiosity is powered by a nuclear battery (called an MMRTG) that turns heat from decaying plutonium-238 into steady electricity, letting it work day and night in any weather.</li>
+        <li><strong>Instruments and Tools:</strong> Curiosity carries 17 cameras, a 7-foot robotic arm with a rock drill, and 10 science instruments. Some of the coolest tools include ChemCam (a laser that zaps rocks from over 20 feet away to see what they are made of) and two internal labs (SAM and CheMin) that bake and X-ray powdered rock samples inside the rover's body.</li>
+      </ul>
+    </section>
+
+    <section id="perseverance">
+      <h2>Perseverance Rover</h2>
+      <img src="img/perseverance.jpg" alt="NASA’s Perseverance rover exploring the rocky floor of Mars’ Jezero Crater, featuring six upgraded aluminum wheels, a tall camera mast, and a 7-foot robotic arm with a heavy coring drill turret on the end.">
+      
+      <h3>Mission Overview</h3>
+      <p>While Curiosity proved that ancient Mars could have supported life, NASA’s Mars 2020 Perseverance rover was built to take the next big step: actually searching for signs of past microscopic life. Exploring an ancient lakebed and river delta, Perseverance studies Martian geology, tests new technology for future astronauts, and drills core samples of rock and soil. It seals these samples in ultra-clean titanium tubes so a future mission can eventually bring them back to Earth for scientists to study in real labs.</p>
+      
+      <h3>Launch and Landing</h3>
+      <p>Perseverance launched from Cape Canaveral, Florida, on July 30, 2020, aboard an Atlas V rocket. After a seven-month journey through space, it touched down inside Jezero Crater on February 18, 2021. Like Curiosity, Perseverance used a rocket-powered "sky crane" to lower itself gently onto the ground. However, it also used a brand-new AI autopilot system called Terrain-Relative Navigation, which scanned the ground during descent and steered the rover away from dangerous boulders and cliffs on its own.</p>
+      
+      <h3>Major Discoveries</h3>
+      <ul>
+        <li><strong>Potential Biosignatures in "Cheyava Falls":</strong> In July 2024, Perseverance drilled into a rock nicknamed "Cheyava Falls" and found organic carbon molecules alongside tiny spots enriched with iron phosphate and iron sulfide—minerals that on Earth are often left behind by ancient microbes. After a year of peer review, NASA scientists published the findings in 2025 as one of the strongest hints yet of potential past life on Mars.</li>
+        <li><strong>Making Oxygen on Mars:</strong> Using a toaster-sized experiment called MOXIE, Perseverance successfully converted carbon dioxide from the thin Martian air into pure, breathable oxygen, proving that future astronauts could make their own air and rocket fuel on the Red Planet.</li>
+        <li><strong>First Powered Flight on Another Planet:</strong> Perseverance carried a small robotic helicopter named Ingenuity strapped to its belly. In April 2021, Ingenuity made history with the first powered, controlled flight on another world, completing 72 flights before retiring in 2024.</li>
+        <li><strong>Record-Breaking Distance:</strong> Thanks to upgraded self-driving software, Perseverance drove past 28.10 miles (45.22 kilometers) in October 2026—breaking the off-world driving distance record in just 5½ years.</li>
+      </ul>
+
+      <h3>Technical and Design Features</h3>
+      <ul>
+        <li><strong>Size and Mobility:</strong> Roughly the size of a car, Perseverance is 10 feet long, 9 feet wide, and 7 feet tall, weighing 2,260 pounds (making it about 275 pounds heavier than Curiosity). Its six aluminum wheels were redesigned to be narrower, thicker, and stronger so sharp Martian rocks wouldn't puncture them.</li>
+        <li><strong>Power Source:</strong> Like Curiosity, Perseverance runs on a nuclear battery (MMRTG) powered by decaying plutonium-238, giving it reliable electricity day and night without needing solar panels.</li>
+        <li><strong>Instruments and Tools:</strong> Perseverance carries 23 cameras (the most ever sent to another planet), two microphones that recorded the first sounds of Martian wind, and seven primary science instruments. Key tools include SuperCam (a rock-zapping laser), SHERLOC and PIXL (arm-mounted scanners that hunt for organic molecules and minerals), and RIMFAX (ground-penetrating radar that maps rock layers up to 33 feet underground).</li>
+      </ul>
+    </section>
   </main>
+
+  <footer>
+    <p>
+      Learn more at the official 
+      <a href="https://nasa.gov" target="_blank" rel="noopener noreferrer">NASA Mars Exploration Program</a>.
+    </p>
+    <p>Contact: <a href="mailto:tlwest2@ualr.edu">tlwest2@ualr.edu</a></p>
+    <p>This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+  </footer>
 </body>
 </html>
